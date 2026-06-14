@@ -1,0 +1,63 @@
+# ─── Python ───────────────────────────────────────────────
+*.pyc
+*.pyo
+*.pyd
+**/__pycache__/
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ─── Django ───────────────────────────────────────────────
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static/
+
+# ─── Environment & Secrets ────────────────────────────────
+.env
+.env.*
+*.env
+# Keep the example template (safe to commit)
+!.env.example
+
+# ─── Virtual Environment ──────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ─── Testing & Coverage ───────────────────────────────────
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ─── IDE & Editors ────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# ─── Docker ───────────────────────────────────────────────
+*.override.yml
+docker-compose.override.yml
+
+# ─── OS ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Celery ───────────────────────────────────────────────
+celerybeat-schedule
+celerybeat.pid
